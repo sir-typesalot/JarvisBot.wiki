@@ -3,6 +3,7 @@
 ## Intro to JarvisBot
 ### Commands
 The commands that have been added so far are as below. These will continue to be updated as they are added:\
+\
 **!ping** - To get a 'pong' response from the Bot. Mainly used to check if it is online.\
 \
 **!pomodor {time}** - Can be used to set a timer for the minutes specified. If a timer is already running, then status or stop can be used instead of {time} to get the status or stop the instance.\
