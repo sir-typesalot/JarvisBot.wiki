@@ -10,5 +10,7 @@ The commands that have been added so far are as below. These will continue to be
 \
 **!add {num} + {num}** - You can use this to add numbers. Be sure to keep correct spacing.\
 \
-**!minus {num} - {num}** - You can use this to subtract numbers. Again, be sure to keep correct spacing.
+**!minus {num} - {num}** - You can use this to subtract numbers. Again, be sure to keep correct spacing.\
+\
+**!heads** - You can use this to flip Heads or Tails.
 
