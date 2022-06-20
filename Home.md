@@ -29,6 +29,5 @@ ex: `!pomodor 10 5 2` - Creates a timer for 10 minutes with 5 minutes of rest an
 * `!activity scoreboard` - To get the current scoreboard use this. It will output a list of active minutes, grouped by day and user.
 
 \
-`!stock`
-\
-This feature is currently in progress...
+`!market` - These commands can be used to get some basic information on the Stock Markets and some other financial data.
+* `!market status` - This will give a list of the Exchanges and Currency markets along with their status.
